@@ -1,5 +1,5 @@
 ยินดีต้อนรับ นักพัฒนาทุกท่าน ที่สนใจการพัฒนา โดยใช้ Microgear Library สำหรับ Python
-หากท่านเพิ่งจะเริ่มต้นพัฒนา แนะนำให้ศึกษา วิธีการติดตั้ง และตัวอย่าง source code ได้จาก [README.md](https://github.com/netpieio/microgear-python/blob/master/README.md)
+หากท่านเพิ่งจะเริ่มต้นพัฒนา แนะนำให้ศึกษา วิธีการติดตั้ง และตัวอย่าง source code ได้จาก [การใช้งานทั่วไป](https://github.com/netpieio/microgear-python/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%84%E0%B8%9B)
 
 # แนะนำ Library
 ---------------------------------
