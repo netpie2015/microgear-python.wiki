@@ -1,4 +1,8 @@
-การลบ Token ที่เคยขอไว้ และขอ Token ใหม่ ทำได้โดยเรียกใช้ฟังก์ชั่น resettoken() จะเป็นการลบ token cache บน microgear และมีการขอ Token ใหม่  เพื่อตอนที่ connect ครั้งต่อไป ในขั้นตอนการรีเซตจะส่งคำสั่ง revoke ไปที่ cloud ก่อนเสมอ ทำให้ Token ที่โดน reset ถูกเปลี่ยนเป็น Token ใหม่ สามารถติดตาม Token ได้ที่ [Key management](https://netpie.io/keys-generate/)
+การลบ token ที่เคยขอไว้ และขอ token ใหม่ ทำได้โดยเรียกใช้ฟังก์ชั่น resettoken() จะเป็นการลบ token cache บน microgear และมีการขอ token ใหม่  เพื่อที่จะใช้ในการ connect ครั้งต่อไป ในขั้นตอนการรีเซตจะส่งคำสั่ง revoke ไปที่ cloud ก่อนเสมอ ทำให้ token ที่โดน reset ถูกเปลี่ยนเป็น token ใหม่ สามารถติดตาม Token ได้ที่ [Key management](https://netpie.io/keys-generate/)
+```python
+client.resettoken()
+```
+และเมื่อเขียนโปรแกรมเสร็จสมบูรณ์ จะได้ app.py ในลักษณะนี้
 
 ```python
 import microgear.client as client
