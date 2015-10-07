@@ -19,7 +19,7 @@ Now I am connected with netpie
 01/10/2015 03:56:56 AM DEBUG    Connected with result code 0
 ````
 
-โดยผลจากการเชื่อมต่อจะมีหลายสถานะ ระบุผ่าน Connected with result code 0-5 และสถานะพิเศษ ได้แก่
+โดยผลจากการเชื่อมต่อจะมีหลายสถานะ ระบุผ่าน Connected with result code 0-5 และสถานะอื่นๆ ได้แก่
 * 0 : การเชื่อมต่อสำเร็จ
 * 1 : Incorrect protocol version.
 * 2 : Invalid client identifier.
