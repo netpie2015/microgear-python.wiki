@@ -29,7 +29,7 @@ Now I am connected with netpie
 * Unknown reason
 
 
-เมื่อการเชื่อมต่อเกิดปัญหาที่ไม่สามารถติดต่อกับ NETPIE ได้ ซึ่งเรียกเหตุการณ์นี้ว่า **reject** เช่น  Connected with result code 1-5 และ Unknown reason เป็นต้น ในกรณีนี้สามารถสร้าง function callback ``on_error(reject);`` เพื่อให้ทราบถึงปัญหาการเชื่อมต่อได้ 
+เมื่อการเชื่อมต่อเกิดปัญหาที่ไม่สามารถติดต่อกับ NETPIE ได้ ซึ่งเรียกเหตุการณ์นี้ว่า **reject** เช่น  Connected with result code 1-5 และ Unknown reason เป็นต้น ในกรณีนี้สามารถสร้าง function callback ``on_reject(msg);`` เพื่อให้ทราบถึงปัญหาการเชื่อมต่อได้ 
 
 ```python
 def callback_reject(msg) :
