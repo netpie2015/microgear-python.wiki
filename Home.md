@@ -14,5 +14,5 @@ Microgear Library เป็นตัวช่วยในการเชื่�
 # ปัญหาที่พบบ่อย
 -----------------------
 * การตรวจสอบปัญหาเบื่องต้น
-* ปัญหาเกี่ยวกับการขอ Token
+* [ปัญหาเกี่ยวกับการขอ Token](https://github.com/netpieio/microgear-python/wiki/ปัญหาเกี่ยวกับการขอ-Token)
 * [ปัญหาเกี่ยวกับการเชื่อมต่อ NETPIE](https://github.com/netpieio/microgear-python/wiki/ปัญหาเกี่ยวกับการเชื่อมต่อ-NETPIE)
