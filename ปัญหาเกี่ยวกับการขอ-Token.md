@@ -21,6 +21,6 @@ client.on_error = callback_error
 * Request token
 * Access token
 
-สำหรับการแก้ปัญหานั้น ตรวจสอบ App ID, App Key, App Secret ถูกต้อง และ Token ที่อยุ่ในไฟล์ microgeat.cache ไม่ถูก disable ไว้ โดยสามารถตรวจสอบได้ที่ ![Key management](https://netpie.io/keys-generate/)
+สำหรับการแก้ปัญหานั้น ตรวจสอบ App ID, App Key, App Secret ว่าถูกต้องหรือไม่ และ Token ที่อยุ่ในไฟล์ microgeat.cache ไม่ถูก disable ไว้ โดยสามารถตรวจสอบได้ที่ [Key management](https://netpie.io/keys-generate/)
 
 
